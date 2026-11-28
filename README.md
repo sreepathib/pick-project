@@ -1,39 +1,31 @@
-#  ProjectGen
+# PickProject
 
-> ok so basically this app generates cool project ideas for students!!
+A Flask app that suggests student projects using skill level, available time, and category, with a local fallback.
 
----
+## Features
 
-##  What it does
+- Generate ideas from student preferences.
+- Return a fallback idea when the provider is unavailable.
 
-- u pick how much time u have, ur skill level and what kind of project u want
-- it uses AI to come up with a unique project idea just for u!!
-- dont like it? hit random idea for instant inspo 
-- saves ur fav ideas so u dont lose them
-- tracks stats like which category u pick the most n stuff
-- shows ur last 5 ideas on the side so u can go back to them
+## Technology
 
----
+Python, Flask, Requests, and HTML templates.
 
-##  Live Site
+## Setup and usage
 
- [pick-project-zeta.vercel.app](https://pick-project-zeta.vercel.app/)
+From the repository root, install the dependencies and start Flask. Open `http://127.0.0.1:5000`.
 
----
+```sh
+python -m pip install -r requirements.txt
+python -m flask --app api/index.py run
+```
 
-##  AI Declaration
+Set `OPENROUTER_API_KEY` for provider-generated ideas. Choose a skill level, time budget, and category in the form.
 
-> Styled and Debugged using Claude (Anthropic)
+## Development notes
 
----
+Claude assisted with styling and debugging.
 
-##  Built with
+## Preview
 
-- HTML, CSS, Vanilla JS
-- Python + Flask
-- OpenRouter AI (gpt-4o-mini)
-- Vercel
-
-<img width="1919" height="934" alt="Screenshot 2026-04-11 204648" src="https://github.com/user-attachments/assets/176eb0e2-1152-46e2-802a-bc31bd7e8166" />
-
-
+[Open the demo](https://pick-project-zeta.vercel.app)
